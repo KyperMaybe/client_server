@@ -1,5 +1,3 @@
-﻿# TCP-клиент и сервер
-
 ## Сборка
 
 Откройте `client_server.slnx` в Visual Studio и соберите x64. vcpkg подключит fmt и SQLite при первой сборке.
